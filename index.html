@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en" class="is-booting">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pradeep Kumar - Frontend Developer</title>
+<meta name="description" content="Pradeep Kumar - Frontend Developer in Chennai. 3+ years building fast, accessible React and TypeScript interfaces. Available to join immediately.">
+<meta name="theme-color" content="#050403">
+<meta property="og:title" content="Pradeep Kumar - Frontend Developer">
+<meta property="og:description" content="React and TypeScript interfaces that are fast, accessible and pixel-accurate.">
+<meta property="og:type" content="website">
+
+<link rel="preload" href="public/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="public/fonts/oswald-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/styles/app.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Pradeep Kumar, home">PK<span>.</span></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact" class="nav__cta">Hire me</a>
+  </nav>
+</header>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="top">
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <h1 class="hero__fallback">Pradeep Kumar</h1>
+
+  <div class="hero__meta">
+    <p class="hero__role"><span>Frontend Developer</span><b class="sep">-</b><span>React · TypeScript · JavaScript</span></p>
+    <p class="hero__line">Turning designs and business problems into fast, accessible, production-ready interfaces.</p>
+  </div>
+
+  <div class="hero__foot">
+    <span class="pill"><b class="dot"></b> Immediate joiner</span>
+    <span class="hero__loc">Chennai, India</span>
+    <a class="hero__scroll" href="#about" aria-label="Scroll to about">Scroll <i></i></a>
+  </div>
+</section>
+
+<main>
+<!-- ============================ ABOUT ============================ -->
+<section class="sec about" id="about">
+  <p class="eyebrow rv">01 - About</p>
+  <h2 class="big rv">I build the part of the web <em>people actually touch.</em></h2>
+  <div class="about__grid">
+    <p class="lead rv">
+      Frontend Developer (React.js) with 3+ years of experience building scalable, responsive and interactive web applications. I translate UI/UX designs into high-performance code, build reusable components, integrate RESTful APIs and care about clean, maintainable code that matches business and design goals.
+    </p>
+    <ul class="stats">
+      <li class="rv"><b data-count="40" data-suffix="%">0</b><span>faster page load on a React app (Quess Corp)</span></li>
+      <li class="rv"><b data-count="45" data-suffix="%">0</b><span>fewer production runtime errors (ZufiZ)</span></li>
+      <li class="rv"><b data-count="35" data-suffix="%">0</b><span>less frontend effort through reusable components</span></li>
+      <li class="rv"><b data-count="30" data-suffix="%">0</b><span>higher Lighthouse SEO score</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ JOURNEY ============================ -->
+<section class="sec journey" id="journey">
+  <p class="eyebrow rv">02 - Journey</p>
+  <h2 class="big rv">Four years, <em>one direction.</em></h2>
+
+  <div class="journey__wrap" id="journeyWrap">
+    <aside class="dial" aria-hidden="true">
+      <svg viewBox="0 0 200 200" class="dial__svg">
+        <circle class="dial__track" cx="100" cy="100" r="88"/>
+        <circle class="dial__prog" id="dialProg" cx="100" cy="100" r="88"/>
+        <g id="dialTicks"></g>
+        <line class="dial__hand" id="dialHand" x1="154" y1="100" x2="178" y2="100"/>
+        <circle cx="100" cy="100" r="4" class="dial__hub"/>
+      </svg>
+      <div class="dial__year" id="dialYear">2022</div>
+      <div class="dial__label" id="dialLabel">Where it started</div>
+    </aside>
+
+    <ol class="tl" id="tl">
+      <li class="tl__item" data-year="2022" data-label="Where it started">
+        <div class="tl__when">Jan 2022 - Apr 2024</div>
+        <h3>React Developer <span>· ZufiZ Technologies</span></h3>
+        <p class="tl__where">Pondicherry · started as a Software Developer Trainee, grew into a React Developer</p>
+        <ul>
+          <li>Developed <b>5+ scalable web applications</b> with React.js, TypeScript, Tailwind CSS, Material UI and Context API, delivering responsive interfaces from Figma designs.</li>
+          <li>Built reusable data tables, forms, modals, pagination, sorting, filtering and CRUD interfaces, reducing frontend effort by <b>35%</b> across projects.</li>
+          <li>Integrated RESTful APIs with React Hooks, adding loading states, retry mechanisms and error handling that cut production runtime errors by <b>45%</b>.</li>
+          <li>Managed state with Context API, minimising prop drilling and reducing state-related defects by <b>40%</b>.</li>
+          <li>Improved rendering with Hooks, lazy loading, memoization and code splitting; worked with designers, backend engineers and QA in Agile sprints.</li>
+        </ul>
+        <div class="tags"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Material UI</span><span>Context API</span></div>
+      </li>
+
+      <li class="tl__item" data-year="2024" data-label="Freelance chapter">
+        <div class="tl__when">May 2024 - Feb 2025</div>
+        <h3>Freelance Frontend Developer</h3>
+        <p class="tl__where">Independent · remote</p>
+        <ul>
+          <li>Worked independently with clients on freelance frontend projects, owning delivery from design handoff to responsive build.</li>
+          <li>Kept deepening React and TypeScript skills between projects, building towards the next full-time role.</li>
+        </ul>
+        <div class="tags"><span>React</span><span>TypeScript</span><span>Responsive UI</span></div>
+      </li>
+
+      <li class="tl__item" data-year="2025" data-label="Production at scale">
+        <div class="tl__when">Feb 2025 - Jun 2026</div>
+        <h3>Frontend Developer <span>· Quess Corp</span></h3>
+        <p class="tl__where">Bengaluru · full-time</p>
+        <ul>
+          <li>Developed responsive, SEO-friendly pages in React.js with cross-browser support across desktop, tablet and mobile.</li>
+          <li>Translated Figma designs into pixel-perfect React interfaces with <b>95%+ visual fidelity</b>, accelerated with GitHub Copilot.</li>
+          <li>Built reusable modular UI components that cut frontend development effort by <b>35%</b>.</li>
+          <li>Improved page load time by roughly <b>40%</b> through asset optimisation and render-blocking reduction.</li>
+          <li>Raised Lighthouse SEO scores by <b>30%</b> with semantic HTML, structured metadata, Open Graph tags and accessibility work.</li>
+        </ul>
+        <div class="tags"><span>React</span><span>SEO</span><span>Performance</span><span>Figma to code</span></div>
+      </li>
+
+      <li class="tl__item" data-year="2026" data-label="What's next">
+        <div class="tl__when">Now</div>
+        <h3>Open to my next role</h3>
+        <p class="tl__where">Chennai · remote or hybrid · immediate joiner</p>
+        <ul>
+          <li>Looking for a Frontend or React role where I can own interfaces end to end and keep shipping.</li>
+        </ul>
+        <a class="btn" href="#contact">Let's talk</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ WORK ============================ -->
+<section class="sec work" id="work">
+  <p class="eyebrow rv">03 - Selected work</p>
+  <h2 class="big rv">Things I've <em>shipped.</em></h2>
+
+  <div class="cards">
+
+    <article class="card card--wide rv" style="--h:200">
+      <div class="card__cover">
+        <img src="public/projects/marketspark.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="card__no">01</span>
+      </div>
+      <div class="card__body">
+        <p class="card__kind">Featured · Web app</p>
+        <h3>MarketSpark</h3>
+        <p>Command-centre dashboard for 5G-ready managed wireless, giving enterprises visibility and control. Reusable components, multi-step forms with dynamic Formik and Yup validation, and REST API integration. useMemo, useCallback, lazy loading and code splitting cut the initial bundle by <b>25%</b>.</p>
+        <div class="tags"><span>React</span><span>Material UI</span><span>Formik</span><span>Yup</span><span>Regex</span><span>REST API</span></div>
+        <div class="card__links"><a href="https://www.marketspark.com/product/" target="_blank" rel="noopener">Live site ↗</a></div>
+      </div>
+    </article>
+
+    <article class="card rv" style="--h:150">
+      <div class="card__cover">
+        <img src="public/projects/vinayak.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="card__no">02</span>
+      </div>
+      <div class="card__body">
+        <p class="card__kind">ZufiZ Technologies · Web app</p>
+        <h3>Vinayak</h3>
+        <p>Responsive data-management application with reusable table components supporting sorting, filtering, pagination and CRUD, plus REST integration with loading indicators and error handling.</p>
+        <div class="tags"><span>React</span><span>Material UI</span><span>REST API</span><span>Regex</span></div>
+        <div class="card__links"><a href="https://www.vinayak.com.sg" target="_blank" rel="noopener">Live site ↗</a></div>
+      </div>
+    </article>
+
+    <article class="card rv" style="--h:275">
+      <div class="card__cover">
+        <img src="public/projects/arii.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="card__no">03</span>
+      </div>
+      <div class="card__body">
+        <p class="card__kind">ZufiZ Technologies · Mobile + web</p>
+        <h3>ARii - Cognitive Skills Monitoring</h3>
+        <p>An AI-powered platform that evaluates students' cognitive skills and keeps parents, teachers and students in sync. I built the mobile app with React, TypeScript and Capacitor for Android and iOS (live on Google Play), and the responsive web app with role-based views.</p>
+        <div class="tags"><span>React</span><span>TypeScript</span><span>Capacitor</span><span>React Router</span></div>
+      </div>
+    </article>
+
+    <article class="card rv" style="--h:38">
+      <div class="card__cover">
+        <img src="public/projects/inventory-portal.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="card__no">04</span>
+      </div>
+      <div class="card__body">
+        <p class="card__kind">ZufiZ Technologies · Web app</p>
+        <h3>Inventory Management Portal</h3>
+        <p>Scaffolding order, approval, stock and delivery workflow. Advanced form validation cut unnecessary submissions by <b>50%</b>, and a reusable component library lifted team productivity by <b>40%</b>.</p>
+        <div class="tags"><span>React</span><span>Forms</span><span>CRUD</span><span>Data tables</span></div>
+      </div>
+    </article>
+
+    <article class="card rv" style="--h:320">
+      <div class="card__cover">
+        <img src="public/projects/fan-engagement.jpg" alt="" loading="lazy" onerror="this.remove()">
+        <span class="card__no">05</span>
+      </div>
+      <div class="card__body">
+        <p class="card__kind">ZufiZ Technologies · Web</p>
+        <h3>Remote Fan Engagement Platform</h3>
+        <p>Front end for a global "Internet of Fans" platform that connects remote audiences to live events in real time. Responsive layouts with CSS Grid, Flexbox and Bootstrap, carousels and multi-page navigation.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ SKILLS ============================ -->
+<section class="sec skills" id="skills">
+  <p class="eyebrow rv">04 - Toolkit</p>
+  <h2 class="big rv">The periodic table <em>of my stack.</em></h2>
+  <p class="lead rv pt__hint">Hover, click or use the arrow keys. Type a letter to jump to a key.</p>
+
+  <div class="pt rv" id="pt">
+    <div class="pt__filters" id="ptFilters" role="group" aria-label="Filter by category"></div>
+    <div class="pt__board" id="ptBoard" role="grid" aria-label="Technical skills"></div>
+    <div class="pt__detail" id="ptDetail" aria-live="polite"></div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>REACT</span><span>SASS</span><span>TYPESCRIPT</span><span>REDUX</span><span>TAILWIND</span><span>MATERIAL UI</span><span>WEBPACK</span><span>FIGMA</span>
+      <span>REACT</span><span>SASS</span><span>TYPESCRIPT</span><span>REDUX</span><span>TAILWIND</span><span>MATERIAL UI</span><span>WEBPACK</span><span>FIGMA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONTACT ============================ -->
+<section class="sec contact" id="contact">
+  <p class="eyebrow rv">05 - Contact</p>
+  <h2 class="huge rv">Let's build<br><em>something.</em></h2>
+  <p class="lead rv">I'm available to join immediately. The fastest way to reach me is email.</p>
+
+  <div class="contact__links rv">
+    <a class="btn btn--big" href="mailto:s.pradeepkumar7305@gmail.com">s.pradeepkumar7305@gmail.com</a>
+    <a class="btn btn--ghost" href="public/Pradeep-Kumar-Resume.pdf" download>Download resume</a>
+  </div>
+  <ul class="socials rv">
+    <li><a href="https://www.linkedin.com/in/pradeep-kumar-904192221" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+    <li><a href="https://github.com/PradeepKumar8371" target="_blank" rel="noopener">GitHub ↗</a></li>
+    <li><a href="tel:+919361196509">+91 93611 96509</a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="foot">
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
